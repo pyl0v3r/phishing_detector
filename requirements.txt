@@ -3,3 +3,4 @@ beautifulsoup4
 python-whois
 bandit
 semgrep
+urllib3>=2.6.0 # not directly required, pinned by Snyk to avoid a vulnerability
